@@ -13,7 +13,7 @@
 
 	<groupId>org.eclipse.m2e.wtp</groupId>
 	<artifactId>org.eclipse.m2e.wtp.parent</artifactId>
-	<version>1.6.3-SNAPSHOT</version>
+	<version>1.6.4-SNAPSHOT</version>
 	<packaging>pom</packaging>
 
 	<name>M2E-WTP :: Parent</name>
@@ -22,7 +22,7 @@
 
 	<properties>
 		<tycho-version>5.0.4</tycho-version>
-		<jarsigner-version>1.5.7</jarsigner-version>
+		<jarsigner-version>1.5.8</jarsigner-version>
 		<maven-resources-plugin-version>3.5.0</maven-resources-plugin-version>
 		<tycho.scmUrl>scm:git:http://github.com/eclipse-m2e/m2e-wtp/m2e-wtp.git</tycho.scmUrl>
 		<git.dirtyWorkingTree>warning</git.dirtyWorkingTree>
