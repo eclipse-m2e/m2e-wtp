@@ -95,7 +95,7 @@ public void updateConfiguration(IProject project, MavenProject mavenProject, Ear
 
     IMavenExecutionContext executionContext = mavenFacade.createExecutionContext();
     //Create a maven request + session
-    MavenExecutionPlan executionPlan = mavenFacade.calculateExecutionPlan(Collections.singletonList("ear:generate-application-xml"), monitor); //$NON-NLS-1$ 
+    MavenExecutionPlan executionPlan = mavenFacade.setupExecutionPlan(Collections.singletonList("ear:generate-application-xml"), monitor); //$NON-NLS-1$ 
     MojoExecution genConfigMojo = getExecution(executionPlan, "maven-ear-plugin", "generate-application-xml"); //$NON-NLS-1$ //$NON-NLS-2$
     if(genConfigMojo == null) {
       //TODO Better error management
