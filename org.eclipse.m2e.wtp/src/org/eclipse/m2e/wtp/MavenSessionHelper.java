@@ -58,7 +58,7 @@ public class MavenSessionHelper {
 	public void ensureDependenciesAreResolved(String pluginId, String goal, IProgressMonitor monitor)
 			throws CoreException {
 		project = facade.getMavenProject(monitor);
-		MavenExecutionPlan executionPlan = facade.calculateExecutionPlan(Collections.singletonList(goal), monitor);
+		MavenExecutionPlan executionPlan = facade.setupExecutionPlan(Collections.singletonList(goal), monitor);
 
 		MojoExecution execution = getExecution(executionPlan, pluginId);
 		IMavenExecutionContext context = facade.createExecutionContext();

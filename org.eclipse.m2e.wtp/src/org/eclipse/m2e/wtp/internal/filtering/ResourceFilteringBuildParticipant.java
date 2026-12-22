@@ -230,7 +230,7 @@ public void clean(IProgressMonitor monitor) throws CoreException {
     request.setOffline(true);
 
 
-    MavenExecutionPlan executionPlan = facade.calculateExecutionPlan(Collections.singletonList("resources:copy-resources"), monitor); //$NON-NLS-1$
+    MavenExecutionPlan executionPlan = facade.setupExecutionPlan(Collections.singletonList("resources:copy-resources"), monitor); //$NON-NLS-1$
     MojoExecution copyFilteredResourcesMojo = getExecution(executionPlan, "maven-resources-plugin"); //$NON-NLS-1$
     if (copyFilteredResourcesMojo == null) return;
 
